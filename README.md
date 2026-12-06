@@ -33,8 +33,8 @@ Designer, and the wizard. It does not open files made by version 1.
 | `python crm_builder.py` | Any platform, if you already have Python 3.9+ with tkinter (`pip install -r requirements.txt` adds Excel support). A `.crm` file can be given as the first argument. |
 | `CRM Builder selftest` | Makes a CRM from every template in a temporary folder and exercises it - records, notes, tasks, files, search, accounts and permissions, encryption, CSV and Excel import - then opens every page of the window in all three themes (phosphor, dark, light), and writes `crm-builder-selftest.txt`. The build scripts run this on the finished app and refuse to say DONE unless it reads `SELF-TEST PASSED`. Also `run.bat selftest` / `./run.command selftest`. |
 
-The repository is deliberately flat - no Windows/Mac subfolders. The extension
-already says which operating system a file is for.
+There are no separate Windows and Mac folders: the extension already says
+which operating system a file is for.
 
 **First build on a clean machine takes a few minutes** (Python, Homebrew,
 wheels, PyInstaller). After that it is about a minute. Watch
